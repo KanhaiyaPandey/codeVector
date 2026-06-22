@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 
-const API = "http://localhost:3000";
+const API = import.meta.env.VITE_BACKEND_API || "http://localhost:3000";
 const CATEGORIES = ["All", "Electronics", "Clothing", "Books", "Food", "Sports"];
 
 const limitFromUrl = Number(new URLSearchParams(globalThis.location.search).get("limit")) || 20;
